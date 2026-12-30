@@ -1,5 +1,5 @@
 import XCTest
-#if !os(Linux)
+#if canImport(CoreLocation)
 import CoreLocation
 #endif
 import Turf
